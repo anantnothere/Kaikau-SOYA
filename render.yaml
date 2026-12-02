@@ -15,6 +15,6 @@ services:
       - key: KAIKAU_RAG_LITE
         value: "1"
       - key: KAIKAU_CORS_ORIGIN_REGEX
-        value: ^https://kaikau-soya.*\.vercel\.app$
+        value: ^https://([a-z0-9-]+\.)*vercel\.app$
       - key: ANTHROPIC_API_KEY
         sync: false

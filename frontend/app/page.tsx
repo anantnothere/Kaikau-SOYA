@@ -102,6 +102,12 @@ export default function Home() {
             </span>
           </button>
           <div className="flex items-center gap-2">
+            {health === undefined && (
+              <span title="The free server sleeps when idle; waking it can take up to a minute"
+                className="hidden rounded-full bg-kaikau-50 px-2.5 py-1 text-[11px] font-medium text-kaikau-700 sm:inline-flex">
+                Waking server…
+              </span>
+            )}
             {health !== undefined && (
               <span title={health?.llm.available ? `Model: ${health.llm.model}` : "No LLM key configured — answers show retrieved evidence and model outputs directly"}
                 className={`hidden rounded-full px-2.5 py-1 text-[11px] font-medium sm:inline-flex ${

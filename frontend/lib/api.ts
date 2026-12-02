@@ -1,6 +1,16 @@
 // Client for the Kaikau SOYA FastAPI backend (Server-Sent Events over POST).
 
-export const API_URL = (process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000").replace(/\/$/, "");
+// Hosted API (Render). Used when NEXT_PUBLIC_API_URL is not set and the page is not served from localhost.
+const HOSTED_API = "https://kaikau-soya-api.onrender.com";
+
+function resolveApiUrl(): string {
+  const env = process.env.NEXT_PUBLIC_API_URL;
+  if (env) return env.replace(/\/$/, "");
+  if (typeof window !== "undefined" && !["localhost", "127.0.0.1"].includes(window.location.hostname)) return HOSTED_API;
+  return "http://localhost:8000";
+}
+
+export const apiUrl = () => resolveApiUrl();
 
 export type Citation = {
   label: string;
@@ -43,7 +53,7 @@ export type AgentEvent =
 export type ChatTurn = { role: "user" | "assistant"; content: string };
 
 export async function* streamChat(messages: ChatTurn[], signal: AbortSignal): AsyncGenerator<AgentEvent> {
-  const res = await fetch(`${API_URL}/api/chat`, {
+  const res = await fetch(`${apiUrl()}/api/chat`, {
     method: "POST",
     headers: { "Content-Type": "application/json", Accept: "text/event-stream" },
     body: JSON.stringify({ messages }),
@@ -76,13 +86,19 @@ export async function* streamChat(messages: ChatTurn[], signal: AbortSignal): As
 
 export type Health = { llm: { available: boolean; model: string | null; mode: string } };
 
-export async function getHealth(): Promise<Health | null> {
-  try {
-    const r = await fetch(`${API_URL}/api/health`, { cache: "no-store" });
-    return r.ok ? await r.json() : null;
-  } catch {
-    return null;
+// The free Render instance sleeps when idle and needs up to ~60 s to wake, so keep trying for ~2 minutes.
+export async function getHealth(attempts = 8): Promise<Health | null> {
+  for (let i = 0; i < attempts; i++) {
+    try {
+      const ctrl = new AbortController();
+      const t = setTimeout(() => ctrl.abort(), 20000);
+      const r = await fetch(`${apiUrl()}/api/health`, { cache: "no-store", signal: ctrl.signal });
+      clearTimeout(t);
+      if (r.ok) return await r.json();
+    } catch { /* asleep or unreachable — retry */ }
+    await new Promise((res) => setTimeout(res, 5000));
   }
+  return null;
 }
 
 export const TOOL_LABELS: Record<string, string> = {
