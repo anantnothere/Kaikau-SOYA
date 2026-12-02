@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { height: 100%; }
+::selection { background: #dec6f7; }
+
+/* Markdown answer styling */
+.prose-k { font-size: 0.95rem; line-height: 1.7; color: #23202a; overflow-wrap: anywhere; }
+.prose-k > * + * { margin-top: 0.75em; }
+.prose-k h1, .prose-k h2, .prose-k h3, .prose-k h4 { font-weight: 650; letter-spacing: -0.01em; margin-top: 1.25em; }
+.prose-k h1 { font-size: 1.3rem; } .prose-k h2 { font-size: 1.15rem; } .prose-k h3 { font-size: 1.02rem; color: #5d2b88; }
+.prose-k ul { list-style: disc; padding-left: 1.3em; } .prose-k ol { list-style: decimal; padding-left: 1.4em; }
+.prose-k li + li { margin-top: 0.25em; }
+.prose-k a { color: #7634ad; text-decoration: underline; text-underline-offset: 2px; }
+.prose-k strong { font-weight: 650; }
+.prose-k code { font-family: var(--font-mono); font-size: 0.85em; background: #f3eefa; padding: 0.1em 0.35em; border-radius: 4px; }
+.prose-k pre { background: #1f1b26; color: #f1ecf8; padding: 0.9em 1em; border-radius: 10px; overflow-x: auto; }
+.prose-k pre code { background: none; padding: 0; color: inherit; }
+.prose-k blockquote { border-left: 3px solid #c9a0f0; padding: 0.15em 0 0.15em 0.9em; color: #55505f; }
+.prose-k hr { border: 0; border-top: 1px solid #ebe7f1; margin: 1.25em 0; }
+.prose-k .table-wrap { overflow-x: auto; border: 1px solid #ebe7f1; border-radius: 10px; }
+.prose-k table { border-collapse: collapse; width: 100%; font-size: 0.86rem; }
+.prose-k th { background: #f7f1fd; font-weight: 600; text-align: left; }
+.prose-k th, .prose-k td { padding: 0.45em 0.75em; border-bottom: 1px solid #ebe7f1; white-space: nowrap; }
+.prose-k tr:last-child td { border-bottom: 0; }
+.prose-k sup a, .prose-k .cite { font-size: 0.75em; }
+.katex-display { overflow-x: auto; overflow-y: hidden; }
+
+.composer-shadow { box-shadow: 0 1px 2px rgba(35,32,42,.04), 0 8px 24px -12px rgba(118,52,173,.22); }

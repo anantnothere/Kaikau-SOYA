@@ -1,0 +1,327 @@
+{
+  "descriptive": {
+    "count": 1393.0,
+    "mean": 5531.6,
+    "std": 1176.0,
+    "min": 4106.4,
+    "25%": 4625.7,
+    "50%": 5170.7,
+    "75%": 6095.4,
+    "max": 10216.3
+  },
+  "period": [
+    "2021-05-31",
+    "2026-09-30"
+  ],
+  "n_business_days": 1393,
+  "daily_logret_std_pct": 1.258,
+  "annualised_vol_pct": 20.0,
+  "yearly": {
+    "2021": {
+      "mean": 7237.0,
+      "min": 5255.0,
+      "max": 10216.0,
+      "std": 1429.0
+    },
+    "2022": {
+      "mean": 6330.0,
+      "min": 4860.0,
+      "max": 7943.0,
+      "std": 909.0
+    },
+    "2023": {
+      "mean": 5205.0,
+      "min": 4543.0,
+      "max": 5790.0,
+      "std": 279.0
+    },
+    "2024": {
+      "mean": 4615.0,
+      "min": 4246.0,
+      "max": 4911.0,
+      "std": 156.0
+    },
+    "2025": {
+      "mean": 4456.0,
+      "min": 4106.0,
+      "max": 4909.0,
+      "std": 175.0
+    },
+    "2026": {
+      "mean": 6219.0,
+      "min": 4923.0,
+      "max": 7529.0,
+      "std": 730.0
+    }
+  },
+  "monthly_seasonality_pct": {
+    "1": {
+      "mean": -0.53,
+      "std": 4.72,
+      "count": 5
+    },
+    "2": {
+      "mean": -0.14,
+      "std": 5.87,
+      "count": 5
+    },
+    "3": {
+      "mean": 1.58,
+      "std": 9.86,
+      "count": 5
+    },
+    "4": {
+      "mean": 5.34,
+      "std": 7.92,
+      "count": 5
+    },
+    "5": {
+      "mean": 3.9,
+      "std": 11.45,
+      "count": 6
+    },
+    "6": {
+      "mean": 1.3,
+      "std": 10.01,
+      "count": 6
+    },
+    "7": {
+      "mean": 2.01,
+      "std": 11.15,
+      "count": 6
+    },
+    "8": {
+      "mean": 2.36,
+      "std": 11.24,
+      "count": 6
+    },
+    "9": {
+      "mean": -4.11,
+      "std": 8.83,
+      "count": 6
+    },
+    "10": {
+      "mean": -7.5,
+      "std": 11.95,
+      "count": 5
+    },
+    "11": {
+      "mean": -2.56,
+      "std": 11.45,
+      "count": 5
+    },
+    "12": {
+      "mean": -2.75,
+      "std": 9.99,
+      "count": 5
+    }
+  },
+  "avg_mom_change_pct": {
+    "1": 2.85,
+    "2": 0.43,
+    "3": 1.59,
+    "4": 3.87,
+    "5": 1.71,
+    "6": -2.36,
+    "7": 0.86,
+    "8": 0.57,
+    "9": -5.9,
+    "10": -7.95,
+    "11": 5.58,
+    "12": 0.01
+  },
+  "weekday_mean_logret_pct": {
+    "0": -0.0858,
+    "1": 0.0001,
+    "2": 0.0031,
+    "3": 0.0291,
+    "4": -0.0201
+  },
+  "stationarity": {
+    "adf_log_price_p": 0.1873,
+    "adf_logret_p": 0.0,
+    "kpss_log_price_p": 0.01,
+    "kpss_logret_p": 0.1,
+    "interpretation": "Log price is non-stationary (unit root not rejected / KPSS rejects); daily log returns are stationary \u2192 model returns, not levels."
+  },
+  "acf_logret": [
+    0.329,
+    0.066,
+    0.003,
+    0.043,
+    0.149,
+    0.079,
+    0.071,
+    0.083,
+    0.05,
+    0.07
+  ],
+  "pacf_logret": [
+    0.33,
+    -0.047,
+    -0.005,
+    0.053,
+    0.134,
+    -0.015,
+    0.053,
+    0.058,
+    -0.001,
+    0.041
+  ],
+  "outlier_days": [
+    [
+      "2021-07-19",
+      5.12
+    ],
+    [
+      "2021-07-26",
+      10.12
+    ],
+    [
+      "2021-08-09",
+      -9.52
+    ],
+    [
+      "2021-09-06",
+      -7.27
+    ],
+    [
+      "2021-09-20",
+      -22.19
+    ],
+    [
+      "2021-11-22",
+      6.0
+    ],
+    [
+      "2022-09-26",
+      -5.99
+    ],
+    [
+      "2026-05-11",
+      6.63
+    ]
+  ],
+  "change_points": [
+    "2021-09-12",
+    "2022-07-24",
+    "2023-12-31",
+    "2026-01-04",
+    "2026-04-19"
+  ],
+  "rolling_vol_latest_pct": 17.8,
+  "vol_by_year_pct": {
+    "2021": 45.4,
+    "2022": 19.9,
+    "2023": 9.7,
+    "2024": 8.9,
+    "2025": 8.8,
+    "2026": 19.1
+  },
+  "mandi_spread_vs_indore_plant": {
+    "Nagpur Plant": {
+      "mean": 71.0,
+      "std": 402.0,
+      "count": 17.0
+    },
+    "Indore Plant": {
+      "mean": 0.0,
+      "std": 0.0,
+      "count": 17.0
+    },
+    "Latur Mandi": {
+      "mean": -34.0,
+      "std": 255.0,
+      "count": 16.0
+    },
+    "Kota Plant": {
+      "mean": -73.0,
+      "std": 181.0,
+      "count": 16.0
+    },
+    "Bhawani Mandi/Jhalawar Plant": {
+      "mean": -112.0,
+      "std": 186.0,
+      "count": 14.0
+    },
+    "Baran Plant": {
+      "mean": -127.0,
+      "std": 208.0,
+      "count": 15.0
+    },
+    "Akola Mandi": {
+      "mean": -140.0,
+      "std": 165.0,
+      "count": 17.0
+    },
+    "Indore Mandi": {
+      "mean": -145.0,
+      "std": 107.0,
+      "count": 16.0
+    },
+    "Bhawani Mandi/Jhalawar Mandi": {
+      "mean": -149.0,
+      "std": 121.0,
+      "count": 5.0
+    },
+    "Kota Mandi": {
+      "mean": -178.0,
+      "std": 180.0,
+      "count": 15.0
+    },
+    "Nagpur Mandi": {
+      "mean": -204.0,
+      "std": 254.0,
+      "count": 16.0
+    },
+    "Bundi Plant": {
+      "mean": -212.0,
+      "std": 197.0,
+      "count": 17.0
+    },
+    "Baran Mandi": {
+      "mean": -223.0,
+      "std": 237.0,
+      "count": 13.0
+    },
+    "Bundi Mandi": {
+      "mean": -314.0,
+      "std": 181.0,
+      "count": 14.0
+    }
+  },
+  "mandi_corr_with_indore_plant": {
+    "Akola Mandi": 0.984,
+    "Baran Mandi": 0.972,
+    "Baran Plant": 0.975,
+    "Bhawani Mandi/Jhalawar Plant": 0.979,
+    "Bundi Mandi": 0.983,
+    "Bundi Plant": 0.978,
+    "Indore Mandi": 0.993,
+    "Indore Plant": 1.0,
+    "Kota Mandi": 0.983,
+    "Kota Plant": 0.984,
+    "Latur Mandi": 0.974,
+    "Nagpur Mandi": 0.969,
+    "Nagpur Plant": 0.932
+  },
+  "latest_snapshot": {
+    "date": "2026-10-31",
+    "prices": {
+      "Akola Mandi": 6990.0,
+      "Baran Mandi": 7270.0,
+      "Baran Plant": 7300.0,
+      "Bhawani Mandi/Jhalawar Mandi": 7100.0,
+      "Bhawani Mandi/Jhalawar Plant": 7200.0,
+      "Bundi Mandi": 6880.0,
+      "Bundi Plant": 6850.0,
+      "Indore Mandi": 7200.0,
+      "Indore Plant": 7200.0,
+      "Kota Mandi": 7250.0,
+      "Kota Plant": 7400.0,
+      "Latur Mandi": 7200.0,
+      "Nagpur Mandi": 7100.0,
+      "Nagpur Plant": 7300.0
+    }
+  }
+}

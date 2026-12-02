@@ -1,0 +1,37 @@
+{
+  "exact_rows": 208,
+  "daily_days": 1393,
+  "start": "2021-05-31",
+  "end": "2026-09-30",
+  "overlap": [
+    {
+      "a": "1. Nov-26.pdf",
+      "b": "2. Nov-25.pdf",
+      "days": 397,
+      "mae": 24.0,
+      "bias": 10.9
+    },
+    {
+      "a": "1. Nov-26.pdf",
+      "b": "3. Nov-24.pdf",
+      "days": 32,
+      "mae": 25.7,
+      "bias": 21.8
+    },
+    {
+      "a": "2. Nov-25.pdf",
+      "b": "3. Nov-24.pdf",
+      "days": 367,
+      "mae": 26.2,
+      "bias": 18.1
+    },
+    {
+      "a": "3. Nov-24.pdf",
+      "b": "4. Oct-23.pdf",
+      "days": 335,
+      "mae": 27.8,
+      "bias": -17.5
+    }
+  ],
+  "calib_mae": 116.01929879909898
+}

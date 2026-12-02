@@ -1,0 +1,2 @@
+sentence-transformers
+BAAI/bge-small-en-v1.5

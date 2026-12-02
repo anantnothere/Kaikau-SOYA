@@ -1,0 +1,17 @@
+# Slim runtime for low-memory hosting (Render free, 512 MB): run with KAIKAU_RAG_LITE=1.
+# No PyTorch / sentence-transformers / FAISS / SHAP / training libraries — retrieval is BM25-only,
+# forecasts use the shipped models (ARIMA/Naive refit at inference), SHAP via LightGBM pred_contrib.
+fastapi==0.165.0
+uvicorn==0.55.0
+pydantic==2.14.4
+anthropic==2.16.0
+httpx==0.29.0
+python-dotenv==1.2.4
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+lightgbm==4.7.0
+joblib==1.6.0
+rank-bm25==0.2.2

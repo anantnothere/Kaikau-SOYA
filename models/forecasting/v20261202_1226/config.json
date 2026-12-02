@@ -1,0 +1,159 @@
+{
+  "version": "v20261202_1226",
+  "trained_at": "2026-12-02T12:26:41",
+  "target": "log return of Indore soybean plant price (INR/qtl) over h business days",
+  "horizons_business_days": {
+    "1d": 1,
+    "7d": 5,
+    "15d": 11,
+    "30d": 22
+  },
+  "chosen": {
+    "1d": {
+      "model": "ARIMA(0, 1, 1)",
+      "MAE": 17.449853575127616,
+      "naive_MAE": 19.947270062635592,
+      "skill_vs_naive_pct": 12.52,
+      "artifact": "refit-at-inference"
+    },
+    "7d": {
+      "model": "ARIMA(0, 1, 1)",
+      "MAE": 89.44203025359273,
+      "naive_MAE": 90.36418001412079,
+      "skill_vs_naive_pct": 1.02,
+      "artifact": "refit-at-inference"
+    },
+    "15d": {
+      "model": "ARIMA(0, 1, 1)",
+      "MAE": 150.9999465167982,
+      "naive_MAE": 152.67728029364693,
+      "skill_vs_naive_pct": 1.1,
+      "artifact": "refit-at-inference"
+    },
+    "30d": {
+      "model": "Naive",
+      "MAE": 229.22811326538806,
+      "naive_MAE": 229.22811326538806,
+      "skill_vs_naive_pct": 0.0,
+      "artifact": "rule"
+    }
+  },
+  "arima_order": [
+    0,
+    1,
+    1
+  ],
+  "residual_quantiles": {
+    "1d": {
+      "0.025": -0.010175135316172534,
+      "0.1": -0.004952743697399953,
+      "0.25": -0.0018834800780958005,
+      "0.5": -5.566565561831993e-05,
+      "0.75": 0.002337256696824941,
+      "0.9": 0.00485291160307888,
+      "0.975": 0.009665917571111793
+    },
+    "7d": {
+      "0.025": -0.03791755731291584,
+      "0.1": -0.02506680825190166,
+      "0.25": -0.0143907885209682,
+      "0.5": -0.0013616418522701679,
+      "0.75": 0.011753866496425402,
+      "0.9": 0.027428981345291703,
+      "0.975": 0.04832291636170423
+    },
+    "15d": {
+      "0.025": -0.061386949271151535,
+      "0.1": -0.03901084954110594,
+      "0.25": -0.022527639851825043,
+      "0.5": -0.0059983851680431854,
+      "0.75": 0.018767236890507633,
+      "0.9": 0.053402363782593804,
+      "0.975": 0.08166026241969367
+    },
+    "30d": {
+      "0.025": -0.09011428689325007,
+      "0.1": -0.052444477969641135,
+      "0.25": -0.034036662152908015,
+      "0.5": -0.012253182444508681,
+      "0.75": 0.02675660884355624,
+      "0.9": 0.07385282668707767,
+      "0.975": 0.1415215157690764
+    }
+  },
+  "features": [
+    "ret_1",
+    "ret_2",
+    "ret_3",
+    "ret_5",
+    "ret_10",
+    "ret_21",
+    "ret_42",
+    "ret_63",
+    "ma_ratio_5",
+    "vol_5",
+    "min_ratio_5",
+    "max_ratio_5",
+    "med_ratio_5",
+    "ma_ratio_10",
+    "vol_10",
+    "min_ratio_10",
+    "max_ratio_10",
+    "med_ratio_10",
+    "ma_ratio_21",
+    "vol_21",
+    "min_ratio_21",
+    "max_ratio_21",
+    "med_ratio_21",
+    "ma_ratio_42",
+    "vol_42",
+    "min_ratio_42",
+    "max_ratio_42",
+    "med_ratio_42",
+    "ma_ratio_63",
+    "vol_63",
+    "min_ratio_63",
+    "max_ratio_63",
+    "med_ratio_63",
+    "ma_cross_5_21",
+    "ma_cross_21_63",
+    "month",
+    "quarter",
+    "dow",
+    "doy_sin",
+    "doy_cos",
+    "harvest_season",
+    "lean_season",
+    "price_to_msp",
+    "arr_log",
+    "arr_ma21",
+    "arr_chg21"
+  ],
+  "feature_doc": {
+    "ret_l": "log return over the last l business days (momentum)",
+    "ma_ratio_w": "log distance of price from its w-day moving average",
+    "vol_w": "rolling std of daily log returns (volatility)",
+    "min/max/med_ratio_w": "position of price relative to rolling min/max/median",
+    "ma_cross": "short vs long moving-average spread",
+    "yoy_ret": "log change vs ~1 year ago",
+    "doy_sin/cos, month, quarter": "seasonality",
+    "harvest_season / lean_season": "Indian kharif calendar flags (Oct\u2013Dec arrivals; Jun\u2013Sep lean)",
+    "price_to_msp": "log ratio of price to the season's MSP (support-level proximity)",
+    "arr_*": "digitised MP arrivals level/trend (approximate)"
+  },
+  "dataset": {
+    "file": "data/processed/indore_plant_daily.csv",
+    "sha256_16": "8fc52948e45f79d8",
+    "start": "2021-05-31",
+    "end": "2026-09-30",
+    "rows": 1393
+  },
+  "validation": {
+    "scheme": "expanding-window walk-forward",
+    "test_start": "2023-01-02",
+    "step": 5,
+    "refit_every": 40,
+    "origins": 196
+  },
+  "msp_note": "MSP 2020-24 from uploaded reports; 2025-26 from GoI CCEA; 2026-27 carried forward (not verified)."
+}

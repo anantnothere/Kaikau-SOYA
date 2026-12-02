@@ -1,0 +1,217 @@
+{
+  "raw": 9448,
+  "duplicates_removed": 0,
+  "total": 9448,
+  "with_doi": 7850,
+  "open_access": 3027,
+  "by_domain": {
+    "biology": 2457,
+    "nutrition": 360,
+    "genetics": 904,
+    "proteins": 1303,
+    "food_safety": 454,
+    "biochemistry": 1974,
+    "food_processing": 923,
+    "food_innovation": 170,
+    "fermentation": 536,
+    "flavour_science": 305,
+    "indian_mandi_market": 21,
+    "commodity_economics": 41
+  },
+  "by_tier": {
+    "2": 8699,
+    "1": 71,
+    "5": 354,
+    "3": 324
+  },
+  "by_type": {
+    "article": 8614,
+    "review": 477,
+    "preprint": 357
+  },
+  "crossref": {
+    "verified": 1993,
+    "not_checked": 7447,
+    "error": 3,
+    "title_mismatch": 4,
+    "doi_not_found": 1
+  },
+  "metadata_issues": {
+    "no_authors": 5,
+    "no_venue": 681
+  },
+  "year_range": [
+    1972,
+    2026
+  ],
+  "curated_refs": {
+    "S1": {
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Genome sequence of the palaeopolyploid soybean",
+      "crossref_year": 2010
+    },
+    "S2": {
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "On the domestication of the soybean",
+      "crossref_year": 1970
+    },
+    "S3": {
+      "status": "verified",
+      "similarity": 0.93,
+      "crossref_title": "Stage of Development Descriptions for Soybeans,\n                    <i>Glycine Max</i>\n                    (L.) Merrill\n                    <sup>1</sup>",
+      "crossref_year": 1971
+    },
+    "S4": {
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Crystal structure of soybean 11S globulin: Glycinin A3B4  homohexamer",
+      "crossref_year": 2003
+    },
+    "S5": {
+      "status": "verified",
+      "similarity": 0.94,
+      "crossref_title": "Crystal structures of recombinant and native soybean \u03b2\u2010conglycinin \u03b2 homotrimers",
+      "crossref_year": 2001
+    },
+    "S6": {
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Functional properties of soy proteins",
+      "crossref_year": 1979
+    },
+    "S7": {
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Soybean proteins.  Their functional, chemical, and physical properties",
+      "crossref_year": 1970
+    },
+    "S8": {
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Soybeans",
+      "crossref_year": 1997
+    },
+    "S9": {
+      "status": "no_doi (book/regulation/database \u2014 verify via URL/ISBN)",
+      "url": "https://www.fao.org/ag/humannutrition/35978-02317b979a686a57aa4593304ffc17f06.pdf",
+      "isbn": null
+    },
+    "S10": {
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Protein Digestibility-Corrected Amino Acid Scores and Digestible Indispensable Amino Acid Scores Differentially Describe Protein Quality in Growing Male Rats",
+      "crossref_year": 2015
+    },
+    "S11": {
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Implications of antinutritional components in soybean foods",
+      "crossref_year": 1994
+    },
+    "S12": {
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Nutritional and Health Benefits of Soy Proteins",
+      "crossref_year": 2001
+    },
+    "S13": {
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Soy and Health Update: Evaluation of the Clinical and Epidemiologic Literature",
+      "crossref_year": 2016
+    },
+    "S14": {
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Meta-Analysis of the Effects of Soy Protein Intake on Serum Lipids",
+      "crossref_year": 1995
+    },
+    "S15": {
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Off-Flavor Precursors in Soy Protein Isolate and Novel Strategies for their Removal",
+      "crossref_year": 2013
+    },
+    "S16": {
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Flavor improvement of soybean preparations by genetic removal of lipoxygenase\u20102",
+      "crossref_year": 1987
+    },
+    "S17": {
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Extrusion Process Parameters, Sensory Characteristics, and Structural Properties of a High Moisture Soy Protein Meat Analog",
+      "crossref_year": 2002
+    },
+    "S18": {
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Tempe fermentation, innovation and functionality: update into the third millenium",
+      "crossref_year": 2005
+    },
+    "S19": {
+      "status": "no_doi (book/regulation/database \u2014 verify via URL/ISBN)",
+      "url": "https://fdc.nal.usda.gov/",
+      "isbn": null
+    },
+    "S20": {
+      "status": "no_doi (book/regulation/database \u2014 verify via URL/ISBN)",
+      "url": "https://www.nin.res.in/",
+      "isbn": null
+    },
+    "S21": {
+      "status": "no_doi (book/regulation/database \u2014 verify via URL/ISBN)",
+      "url": "https://www.fssai.gov.in/",
+      "isbn": null
+    },
+    "S22": {
+      "status": "no_doi (book/regulation/database \u2014 verify via URL/ISBN)",
+      "url": "https://www.agriwatch.com",
+      "isbn": null
+    },
+    "S23": {
+      "status": "no_doi (book/regulation/database \u2014 verify via URL/ISBN)",
+      "url": "https://iisrindore.icar.gov.in/",
+      "isbn": null
+    },
+    "S24": {
+      "status": "no_doi (book/regulation/database \u2014 verify via URL/ISBN)",
+      "url": "https://agmarknet.gov.in/",
+      "isbn": null
+    },
+    "S25": {
+      "status": "no_doi (book/regulation/database \u2014 verify via URL/ISBN)",
+      "url": "https://www.sopa.org/",
+      "isbn": null
+    },
+    "S26": {
+      "status": "no_doi (book/regulation/database \u2014 verify via URL/ISBN)",
+      "url": null,
+      "isbn": "9780849329814"
+    },
+    "S27": {
+      "status": "no_doi (book/regulation/database \u2014 verify via URL/ISBN)",
+      "url": null,
+      "isbn": null
+    },
+    "S28": {
+      "status": "no_doi (book/regulation/database \u2014 verify via URL/ISBN)",
+      "url": null,
+      "isbn": null
+    },
+    "S29": {
+      "status": "no_doi (book/regulation/database \u2014 verify via URL/ISBN)",
+      "url": "https://cacp.da.gov.in/",
+      "isbn": null
+    },
+    "S30": {
+      "status": "no_doi (book/regulation/database \u2014 verify via URL/ISBN)",
+      "url": "https://enam.gov.in/",
+      "isbn": null
+    }
+  },
+  "generated": "2026-12-02"
+}

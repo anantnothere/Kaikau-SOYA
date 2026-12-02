@@ -1,0 +1,24 @@
+{
+ "n": 120,
+ "routing_accuracy": 1.0,
+ "hit_at_5": 0.8916666666666667,
+ "mrr_at_10": 0.7987962962962963,
+ "type_mix_top5": [
+  [
+   "peer-reviewed / scholarly (Europe PMC)",
+   483
+  ],
+  [
+   "commercial market research",
+   71
+  ],
+  [
+   "curated synthesis",
+   40
+  ],
+  [
+   "internal model report",
+   6
+  ]
+ ]
+}

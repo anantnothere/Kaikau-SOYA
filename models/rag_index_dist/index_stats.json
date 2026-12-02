@@ -1,0 +1,21 @@
+{
+  "n_docs": 3058,
+  "n_chunks": 5961,
+  "embedder": "sentence-transformers",
+  "dim": 384,
+  "by_collection": {
+    "biochemistry": 1080,
+    "biology": 2914,
+    "flavour_science": 158,
+    "food_innovation": 110,
+    "indian_agri_markets": 24,
+    "nutrition": 248,
+    "food_processing": 793,
+    "protein_science": 586,
+    "commodity_economics": 20,
+    "price_modelling": 28
+  },
+  "derived_from_local_index": true,
+  "excluded_chunks": 11228,
+  "seconds": 0.9
+}

@@ -1,0 +1,46 @@
+# --- secrets
+.env
+.env.*
+!.env.example
+frontend/.env*.local
+
+# --- licensed / private inputs (never commit)
+data/raw/
+data/processed/report_text.jsonl
+data/external/documents/
+data/external/agmarknet/
+
+# --- local full RAG index (may contain licensed report text and closed-access abstracts)
+#     the redistributable index lives in models/rag_index_dist/ and IS committed
+models/rag_index/
+backend/research/source_registry/registry_*.jsonl
+backend/research/source_registry/*.tmp
+
+# --- run logs
+reports/*_log.txt
+reports/epmc_*
+reports/openalex_log.txt
+*.log
+*.err
+
+# --- Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+catboost_info/
+
+# --- Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+
+# --- editors / OS
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp

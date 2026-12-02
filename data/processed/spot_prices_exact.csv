@@ -1,0 +1,209 @@
+date,centre,market_type,state,district,price_inr_qtl,report,page,source
+2021-09-30,Akola,Mandi,Maharashtra,Akola,6000.0,5. Oct-22.pdf,28,annexure_exact
+2021-09-30,Baran,Mandi,Rajasthan,Baran,5300.0,5. Oct-22.pdf,28,annexure_exact
+2021-09-30,Baran,Plant,Rajasthan,Baran,5800.0,5. Oct-22.pdf,28,annexure_exact
+2021-09-30,Bhawani Mandi/Jhalawar,Plant,Rajasthan,Jhalawar,6000.0,5. Oct-22.pdf,28,annexure_exact
+2021-09-30,Bundi,Mandi,Rajasthan,Bundi,5400.0,5. Oct-22.pdf,28,annexure_exact
+2021-09-30,Bundi,Plant,Rajasthan,Bundi,5700.0,5. Oct-22.pdf,28,annexure_exact
+2021-09-30,Indore,Mandi,Madhya Pradesh,Indore,5800.0,5. Oct-22.pdf,28,annexure_exact
+2021-09-30,Indore,Plant,Madhya Pradesh,Indore,6200.0,5. Oct-22.pdf,28,annexure_exact
+2021-09-30,Kota,Mandi,Rajasthan,Kota,5600.0,5. Oct-22.pdf,28,annexure_exact
+2021-09-30,Kota,Plant,Rajasthan,Kota,6400.0,5. Oct-22.pdf,28,annexure_exact
+2021-09-30,Latur,Mandi,Maharashtra,Latur,6800.0,5. Oct-22.pdf,28,annexure_exact
+2021-09-30,Nagpur,Mandi,Maharashtra,Nagpur,6700.0,5. Oct-22.pdf,28,annexure_exact
+2021-09-30,Nagpur,Plant,Maharashtra,Nagpur,7700.0,5. Oct-22.pdf,28,annexure_exact
+2022-08-31,Akola,Mandi,Maharashtra,Akola,5895.0,5. Oct-22.pdf,28,annexure_exact
+2022-08-31,Baran,Plant,Rajasthan,Baran,5000.0,5. Oct-22.pdf,28,annexure_exact
+2022-08-31,Bhawani Mandi/Jhalawar,Plant,Rajasthan,Jhalawar,4970.0,5. Oct-22.pdf,28,annexure_exact
+2022-08-31,Bundi,Plant,Rajasthan,Bundi,5050.0,5. Oct-22.pdf,28,annexure_exact
+2022-08-31,Indore,Plant,Madhya Pradesh,Indore,5650.0,5. Oct-22.pdf,28,annexure_exact
+2022-08-31,Kota,Plant,Rajasthan,Kota,5100.0,5. Oct-22.pdf,28,annexure_exact
+2022-08-31,Nagpur,Plant,Maharashtra,Nagpur,5625.0,5. Oct-22.pdf,28,annexure_exact
+2022-09-30,Akola,Mandi,Maharashtra,Akola,5100.0,4. Oct-23.pdf,34,annexure_exact
+2022-09-30,Baran,Mandi,Rajasthan,Baran,4850.0,4. Oct-23.pdf,34,annexure_exact
+2022-09-30,Baran,Plant,Rajasthan,Baran,4950.0,4. Oct-23.pdf,34,annexure_exact
+2022-09-30,Bhawani Mandi/Jhalawar,Plant,Rajasthan,Jhalawar,5135.0,4. Oct-23.pdf,34,annexure_exact
+2022-09-30,Bundi,Mandi,Rajasthan,Bundi,4800.0,4. Oct-23.pdf,34,annexure_exact
+2022-09-30,Bundi,Plant,Rajasthan,Bundi,4900.0,4. Oct-23.pdf,34,annexure_exact
+2022-09-30,Indore,Mandi,Madhya Pradesh,Indore,4700.0,4. Oct-23.pdf,34,annexure_exact
+2022-09-30,Indore,Plant,Madhya Pradesh,Indore,5000.0,4. Oct-23.pdf,34,annexure_exact
+2022-09-30,Kota,Mandi,Rajasthan,Kota,5100.0,4. Oct-23.pdf,34,annexure_exact
+2022-09-30,Kota,Plant,Rajasthan,Kota,5150.0,4. Oct-23.pdf,34,annexure_exact
+2022-09-30,Latur,Mandi,Maharashtra,Latur,5275.0,4. Oct-23.pdf,34,annexure_exact
+2022-09-30,Nagpur,Mandi,Maharashtra,Nagpur,5160.0,4. Oct-23.pdf,34,annexure_exact
+2022-09-30,Nagpur,Plant,Maharashtra,Nagpur,5360.0,4. Oct-23.pdf,34,annexure_exact
+2023-08-31,Akola,Mandi,Maharashtra,Akola,4880.0,4. Oct-23.pdf,34,annexure_exact
+2023-08-31,Baran,Plant,Rajasthan,Baran,5100.0,4. Oct-23.pdf,34,annexure_exact
+2023-08-31,Bhawani Mandi/Jhalawar,Plant,Rajasthan,Jhalawar,5100.0,4. Oct-23.pdf,34,annexure_exact
+2023-08-31,Bundi,Plant,Rajasthan,Bundi,4850.0,4. Oct-23.pdf,34,annexure_exact
+2023-08-31,Indore,Mandi,Madhya Pradesh,Indore,5000.0,4. Oct-23.pdf,34,annexure_exact
+2023-08-31,Indore,Plant,Madhya Pradesh,Indore,5125.0,4. Oct-23.pdf,34,annexure_exact
+2023-08-31,Kota,Plant,Rajasthan,Kota,4950.0,4. Oct-23.pdf,34,annexure_exact
+2023-08-31,Latur,Mandi,Maharashtra,Latur,5000.0,4. Oct-23.pdf,34,annexure_exact
+2023-08-31,Nagpur,Mandi,Maharashtra,Nagpur,4895.0,4. Oct-23.pdf,34,annexure_exact
+2023-08-31,Nagpur,Plant,Maharashtra,Nagpur,5025.0,4. Oct-23.pdf,34,annexure_exact
+2023-09-30,Akola,Mandi,Maharashtra,Akola,4750.0,4. Oct-23.pdf,34,annexure_exact
+2023-09-30,Baran,Mandi,Rajasthan,Baran,4600.0,4. Oct-23.pdf,34,annexure_exact
+2023-09-30,Bundi,Plant,Rajasthan,Bundi,4600.0,4. Oct-23.pdf,34,annexure_exact
+2023-09-30,Indore,Mandi,Madhya Pradesh,Indore,4800.0,4. Oct-23.pdf,34,annexure_exact
+2023-09-30,Indore,Plant,Madhya Pradesh,Indore,4950.0,4. Oct-23.pdf,34,annexure_exact
+2023-09-30,Kota,Mandi,Rajasthan,Kota,4500.0,4. Oct-23.pdf,34,annexure_exact
+2023-09-30,Latur,Mandi,Maharashtra,Latur,4900.0,4. Oct-23.pdf,34,annexure_exact
+2023-09-30,Nagpur,Mandi,Maharashtra,Nagpur,4850.0,4. Oct-23.pdf,34,annexure_exact
+2023-09-30,Nagpur,Plant,Maharashtra,Nagpur,4950.0,4. Oct-23.pdf,34,annexure_exact
+2023-10-28,Akola,Mandi,Maharashtra,Akola,4800.0,3. Nov-24.pdf,33,annexure_exact
+2023-10-28,Baran,Plant,Rajasthan,Baran,5125.0,3. Nov-24.pdf,33,annexure_exact
+2023-10-28,Bhawani Mandi/Jhalawar,Plant,Rajasthan,Jhalawar,5100.0,3. Nov-24.pdf,33,annexure_exact
+2023-10-28,Bundi,Mandi,Rajasthan,Bundi,5000.0,3. Nov-24.pdf,33,annexure_exact
+2023-10-28,Bundi,Plant,Rajasthan,Bundi,5150.0,3. Nov-24.pdf,33,annexure_exact
+2023-10-28,Indore,Mandi,Madhya Pradesh,Indore,5080.0,3. Nov-24.pdf,33,annexure_exact
+2023-10-28,Indore,Plant,Madhya Pradesh,Indore,5200.0,3. Nov-24.pdf,33,annexure_exact
+2023-10-28,Kota,Mandi,Rajasthan,Kota,4900.0,3. Nov-24.pdf,33,annexure_exact
+2023-10-28,Kota,Plant,Rajasthan,Kota,5050.0,3. Nov-24.pdf,33,annexure_exact
+2023-10-28,Latur,Mandi,Maharashtra,Latur,4800.0,3. Nov-24.pdf,33,annexure_exact
+2023-10-28,Nagpur,Mandi,Maharashtra,Nagpur,4840.0,3. Nov-24.pdf,33,annexure_exact
+2023-10-28,Nagpur,Plant,Maharashtra,Nagpur,5000.0,3. Nov-24.pdf,33,annexure_exact
+2024-09-27,Akola,Mandi,Maharashtra,Akola,4730.0,3. Nov-24.pdf,33,annexure_exact
+2024-09-27,Baran,Mandi,Rajasthan,Baran,4700.0,3. Nov-24.pdf,33,annexure_exact
+2024-09-27,Baran,Plant,Rajasthan,Baran,4750.0,3. Nov-24.pdf,33,annexure_exact
+2024-09-27,Bhawani Mandi/Jhalawar,Plant,Rajasthan,Jhalawar,4750.0,3. Nov-24.pdf,33,annexure_exact
+2024-09-27,Bundi,Mandi,Rajasthan,Bundi,4500.0,3. Nov-24.pdf,33,annexure_exact
+2024-09-27,Bundi,Plant,Rajasthan,Bundi,4600.0,3. Nov-24.pdf,33,annexure_exact
+2024-09-27,Indore,Mandi,Madhya Pradesh,Indore,4750.0,3. Nov-24.pdf,33,annexure_exact
+2024-09-27,Indore,Plant,Madhya Pradesh,Indore,4950.0,3. Nov-24.pdf,33,annexure_exact
+2024-09-27,Kota,Mandi,Rajasthan,Kota,4650.0,3. Nov-24.pdf,33,annexure_exact
+2024-09-27,Kota,Plant,Rajasthan,Kota,4750.0,3. Nov-24.pdf,33,annexure_exact
+2024-09-27,Latur,Mandi,Maharashtra,Latur,4710.0,3. Nov-24.pdf,33,annexure_exact
+2024-09-27,Nagpur,Mandi,Maharashtra,Nagpur,4500.0,3. Nov-24.pdf,33,annexure_exact
+2024-09-27,Nagpur,Plant,Maharashtra,Nagpur,4900.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-21,Akola,Mandi,Maharashtra,Akola,4565.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-21,Baran,Mandi,Rajasthan,Baran,4400.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-21,Baran,Plant,Rajasthan,Baran,4550.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-21,Bhawani Mandi/Jhalawar,Plant,Rajasthan,Jhalawar,4500.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-21,Bundi,Mandi,Rajasthan,Bundi,4400.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-21,Bundi,Plant,Rajasthan,Bundi,4600.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-21,Indore,Mandi,Madhya Pradesh,Indore,4550.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-21,Indore,Plant,Madhya Pradesh,Indore,4650.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-21,Kota,Mandi,Rajasthan,Kota,4450.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-21,Kota,Plant,Rajasthan,Kota,4500.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-21,Latur,Mandi,Maharashtra,Latur,4390.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-21,Nagpur,Mandi,Maharashtra,Nagpur,4260.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-21,Nagpur,Plant,Maharashtra,Nagpur,4650.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-26,Akola,Mandi,Maharashtra,Akola,4545.0,2. Nov-25.pdf,24,annexure_exact
+2024-10-26,Baran,Mandi,Rajasthan,Baran,4575.0,2. Nov-25.pdf,24,annexure_exact
+2024-10-26,Baran,Plant,Rajasthan,Baran,4700.0,2. Nov-25.pdf,24,annexure_exact
+2024-10-26,Bhawani Mandi/Jhalawar,Plant,Rajasthan,Jhalawar,4700.0,2. Nov-25.pdf,24,annexure_exact
+2024-10-26,Bundi,Mandi,Rajasthan,Bundi,4600.0,2. Nov-25.pdf,24,annexure_exact
+2024-10-26,Bundi,Plant,Rajasthan,Bundi,4650.0,2. Nov-25.pdf,24,annexure_exact
+2024-10-26,Indore,Mandi,Madhya Pradesh,Indore,4600.0,2. Nov-25.pdf,24,annexure_exact
+2024-10-26,Indore,Plant,Madhya Pradesh,Indore,4725.0,2. Nov-25.pdf,24,annexure_exact
+2024-10-26,Kota,Mandi,Rajasthan,Kota,4550.0,2. Nov-25.pdf,24,annexure_exact
+2024-10-26,Kota,Plant,Rajasthan,Kota,4600.0,2. Nov-25.pdf,24,annexure_exact
+2024-10-26,Latur,Mandi,Maharashtra,Latur,4550.0,2. Nov-25.pdf,24,annexure_exact
+2024-10-26,Nagpur,Mandi,Maharashtra,Nagpur,4435.0,2. Nov-25.pdf,24,annexure_exact
+2024-10-26,Nagpur,Plant,Maharashtra,Nagpur,4675.0,2. Nov-25.pdf,24,annexure_exact
+2024-10-28,Akola,Mandi,Maharashtra,Akola,4600.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-28,Bundi,Mandi,Rajasthan,Bundi,4600.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-28,Bundi,Plant,Rajasthan,Bundi,4650.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-28,Indore,Mandi,Madhya Pradesh,Indore,4580.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-28,Indore,Plant,Madhya Pradesh,Indore,4725.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-28,Kota,Mandi,Rajasthan,Kota,4550.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-28,Kota,Plant,Rajasthan,Kota,4600.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-28,Latur,Mandi,Maharashtra,Latur,4400.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-28,Nagpur,Mandi,Maharashtra,Nagpur,4350.0,3. Nov-24.pdf,33,annexure_exact
+2024-10-28,Nagpur,Plant,Maharashtra,Nagpur,4650.0,3. Nov-24.pdf,33,annexure_exact
+2025-09-30,Akola,Mandi,Maharashtra,Akola,4150.0,2. Nov-25.pdf,24,annexure_exact
+2025-09-30,Baran,Mandi,Rajasthan,Baran,4400.0,2. Nov-25.pdf,24,annexure_exact
+2025-09-30,Baran,Plant,Rajasthan,Baran,4450.0,2. Nov-25.pdf,24,annexure_exact
+2025-09-30,Bhawani Mandi/Jhalawar,Plant,Rajasthan,Jhalawar,4550.0,2. Nov-25.pdf,24,annexure_exact
+2025-09-30,Bundi,Mandi,Rajasthan,Bundi,4300.0,2. Nov-25.pdf,24,annexure_exact
+2025-09-30,Bundi,Plant,Rajasthan,Bundi,4550.0,2. Nov-25.pdf,24,annexure_exact
+2025-09-30,Indore,Mandi,Madhya Pradesh,Indore,4385.0,2. Nov-25.pdf,24,annexure_exact
+2025-09-30,Indore,Plant,Madhya Pradesh,Indore,4600.0,2. Nov-25.pdf,24,annexure_exact
+2025-09-30,Kota,Mandi,Rajasthan,Kota,4450.0,2. Nov-25.pdf,24,annexure_exact
+2025-09-30,Kota,Plant,Rajasthan,Kota,4500.0,2. Nov-25.pdf,24,annexure_exact
+2025-09-30,Latur,Mandi,Maharashtra,Latur,4625.0,2. Nov-25.pdf,24,annexure_exact
+2025-09-30,Nagpur,Mandi,Maharashtra,Nagpur,4400.0,2. Nov-25.pdf,24,annexure_exact
+2025-09-30,Nagpur,Plant,Maharashtra,Nagpur,4600.0,2. Nov-25.pdf,24,annexure_exact
+2025-10-24,Akola,Mandi,Maharashtra,Akola,4370.0,2. Nov-25.pdf,24,annexure_exact
+2025-10-24,Baran,Mandi,Rajasthan,Baran,4400.0,2. Nov-25.pdf,24,annexure_exact
+2025-10-24,Baran,Plant,Rajasthan,Baran,4500.0,2. Nov-25.pdf,24,annexure_exact
+2025-10-24,Bundi,Mandi,Rajasthan,Bundi,4200.0,2. Nov-25.pdf,24,annexure_exact
+2025-10-24,Bundi,Plant,Rajasthan,Bundi,4400.0,2. Nov-25.pdf,24,annexure_exact
+2025-10-24,Indore,Mandi,Madhya Pradesh,Indore,4450.0,2. Nov-25.pdf,24,annexure_exact
+2025-10-24,Indore,Plant,Madhya Pradesh,Indore,4400.0,2. Nov-25.pdf,24,annexure_exact
+2025-10-24,Kota,Mandi,Rajasthan,Kota,4300.0,2. Nov-25.pdf,24,annexure_exact
+2025-10-24,Kota,Plant,Rajasthan,Kota,4425.0,2. Nov-25.pdf,24,annexure_exact
+2025-10-24,Latur,Mandi,Maharashtra,Latur,4300.0,2. Nov-25.pdf,24,annexure_exact
+2025-10-24,Nagpur,Mandi,Maharashtra,Nagpur,4300.0,2. Nov-25.pdf,24,annexure_exact
+2025-10-24,Nagpur,Plant,Maharashtra,Nagpur,4425.0,2. Nov-25.pdf,24,annexure_exact
+2025-10-31,Akola,Mandi,Maharashtra,Akola,4400.0,1. Nov-26.pdf,19,annexure_exact
+2025-10-31,Baran,Mandi,Rajasthan,Baran,4400.0,1. Nov-26.pdf,19,annexure_exact
+2025-10-31,Baran,Plant,Rajasthan,Baran,4500.0,1. Nov-26.pdf,19,annexure_exact
+2025-10-31,Bhawani Mandi/Jhalawar,Mandi,Rajasthan,Jhalawar,4450.0,1. Nov-26.pdf,19,annexure_exact
+2025-10-31,Bhawani Mandi/Jhalawar,Plant,Rajasthan,Jhalawar,4500.0,1. Nov-26.pdf,19,annexure_exact
+2025-10-31,Bundi,Mandi,Rajasthan,Bundi,4200.0,1. Nov-26.pdf,19,annexure_exact
+2025-10-31,Bundi,Plant,Rajasthan,Bundi,4400.0,1. Nov-26.pdf,19,annexure_exact
+2025-10-31,Indore,Mandi,Madhya Pradesh,Indore,4400.0,1. Nov-26.pdf,19,annexure_exact
+2025-10-31,Indore,Plant,Madhya Pradesh,Indore,4500.0,1. Nov-26.pdf,19,annexure_exact
+2025-10-31,Kota,Mandi,Rajasthan,Kota,4450.0,1. Nov-26.pdf,19,annexure_exact
+2025-10-31,Kota,Plant,Rajasthan,Kota,4500.0,1. Nov-26.pdf,19,annexure_exact
+2025-10-31,Latur,Mandi,Maharashtra,Latur,4500.0,1. Nov-26.pdf,19,annexure_exact
+2025-10-31,Nagpur,Mandi,Maharashtra,Nagpur,4250.0,1. Nov-26.pdf,19,annexure_exact
+2025-10-31,Nagpur,Plant,Maharashtra,Nagpur,4490.0,1. Nov-26.pdf,19,annexure_exact
+2026-04-30,Akola,Mandi,Maharashtra,Akola,6085.0,1. Nov-26.pdf,19,annexure_exact
+2026-04-30,Baran,Mandi,Rajasthan,Baran,6200.0,1. Nov-26.pdf,19,annexure_exact
+2026-04-30,Baran,Plant,Rajasthan,Baran,6100.0,1. Nov-26.pdf,19,annexure_exact
+2026-04-30,Bhawani Mandi/Jhalawar,Mandi,Rajasthan,Jhalawar,6200.0,1. Nov-26.pdf,19,annexure_exact
+2026-04-30,Bhawani Mandi/Jhalawar,Plant,Rajasthan,Jhalawar,6200.0,1. Nov-26.pdf,19,annexure_exact
+2026-04-30,Bundi,Mandi,Rajasthan,Bundi,5800.0,1. Nov-26.pdf,19,annexure_exact
+2026-04-30,Bundi,Plant,Rajasthan,Bundi,5800.0,1. Nov-26.pdf,19,annexure_exact
+2026-04-30,Indore,Mandi,Madhya Pradesh,Indore,6200.0,1. Nov-26.pdf,19,annexure_exact
+2026-04-30,Indore,Plant,Madhya Pradesh,Indore,6275.0,1. Nov-26.pdf,19,annexure_exact
+2026-04-30,Kota,Mandi,Rajasthan,Kota,6200.0,1. Nov-26.pdf,19,annexure_exact
+2026-04-30,Kota,Plant,Rajasthan,Kota,6200.0,1. Nov-26.pdf,19,annexure_exact
+2026-04-30,Latur,Mandi,Maharashtra,Latur,6150.0,1. Nov-26.pdf,19,annexure_exact
+2026-04-30,Nagpur,Mandi,Maharashtra,Nagpur,5900.0,1. Nov-26.pdf,19,annexure_exact
+2026-04-30,Nagpur,Plant,Maharashtra,Nagpur,6350.0,1. Nov-26.pdf,19,annexure_exact
+2026-07-30,Akola,Mandi,Maharashtra,Akola,7170.0,1. Nov-26.pdf,19,annexure_exact
+2026-07-30,Baran,Mandi,Rajasthan,Baran,7000.0,1. Nov-26.pdf,19,annexure_exact
+2026-07-30,Baran,Plant,Rajasthan,Baran,7300.0,1. Nov-26.pdf,19,annexure_exact
+2026-07-30,Bhawani Mandi/Jhalawar,Mandi,Rajasthan,Jhalawar,7030.0,1. Nov-26.pdf,19,annexure_exact
+2026-07-30,Bhawani Mandi/Jhalawar,Plant,Rajasthan,Jhalawar,7050.0,1. Nov-26.pdf,19,annexure_exact
+2026-07-30,Bundi,Mandi,Rajasthan,Bundi,7000.0,1. Nov-26.pdf,19,annexure_exact
+2026-07-30,Bundi,Plant,Rajasthan,Bundi,6950.0,1. Nov-26.pdf,19,annexure_exact
+2026-07-30,Indore,Mandi,Madhya Pradesh,Indore,7085.0,1. Nov-26.pdf,19,annexure_exact
+2026-07-30,Indore,Plant,Madhya Pradesh,Indore,7200.0,1. Nov-26.pdf,19,annexure_exact
+2026-07-30,Kota,Mandi,Rajasthan,Kota,7100.0,1. Nov-26.pdf,19,annexure_exact
+2026-07-30,Kota,Plant,Rajasthan,Kota,7200.0,1. Nov-26.pdf,19,annexure_exact
+2026-07-30,Latur,Mandi,Maharashtra,Latur,7250.0,1. Nov-26.pdf,19,annexure_exact
+2026-07-30,Nagpur,Mandi,Maharashtra,Nagpur,7050.0,1. Nov-26.pdf,19,annexure_exact
+2026-07-30,Nagpur,Plant,Maharashtra,Nagpur,7300.0,1. Nov-26.pdf,19,annexure_exact
+2026-09-30,Akola,Mandi,Maharashtra,Akola,5785.0,1. Nov-26.pdf,19,annexure_exact
+2026-09-30,Baran,Mandi,Rajasthan,Baran,5500.0,1. Nov-26.pdf,19,annexure_exact
+2026-09-30,Baran,Plant,Rajasthan,Baran,5500.0,1. Nov-26.pdf,19,annexure_exact
+2026-09-30,Bhawani Mandi/Jhalawar,Mandi,Rajasthan,Jhalawar,5500.0,1. Nov-26.pdf,19,annexure_exact
+2026-09-30,Bhawani Mandi/Jhalawar,Plant,Rajasthan,Jhalawar,5800.0,1. Nov-26.pdf,19,annexure_exact
+2026-09-30,Bundi,Mandi,Rajasthan,Bundi,5400.0,1. Nov-26.pdf,19,annexure_exact
+2026-09-30,Bundi,Plant,Rajasthan,Bundi,5900.0,1. Nov-26.pdf,19,annexure_exact
+2026-09-30,Indore,Mandi,Madhya Pradesh,Indore,5650.0,1. Nov-26.pdf,19,annexure_exact
+2026-09-30,Indore,Plant,Madhya Pradesh,Indore,5850.0,1. Nov-26.pdf,19,annexure_exact
+2026-09-30,Kota,Mandi,Rajasthan,Kota,5700.0,1. Nov-26.pdf,19,annexure_exact
+2026-09-30,Kota,Plant,Rajasthan,Kota,5750.0,1. Nov-26.pdf,19,annexure_exact
+2026-09-30,Latur,Mandi,Maharashtra,Latur,6150.0,1. Nov-26.pdf,19,annexure_exact
+2026-09-30,Nagpur,Mandi,Maharashtra,Nagpur,5300.0,1. Nov-26.pdf,19,annexure_exact
+2026-09-30,Nagpur,Plant,Maharashtra,Nagpur,5400.0,1. Nov-26.pdf,19,annexure_exact
+2026-10-31,Akola,Mandi,Maharashtra,Akola,6990.0,1. Nov-26.pdf,19,annexure_exact
+2026-10-31,Baran,Mandi,Rajasthan,Baran,7270.0,1. Nov-26.pdf,19,annexure_exact
+2026-10-31,Baran,Plant,Rajasthan,Baran,7300.0,1. Nov-26.pdf,19,annexure_exact
+2026-10-31,Bhawani Mandi/Jhalawar,Mandi,Rajasthan,Jhalawar,7100.0,1. Nov-26.pdf,19,annexure_exact
+2026-10-31,Bhawani Mandi/Jhalawar,Plant,Rajasthan,Jhalawar,7200.0,1. Nov-26.pdf,19,annexure_exact
+2026-10-31,Bundi,Mandi,Rajasthan,Bundi,6880.0,1. Nov-26.pdf,19,annexure_exact
+2026-10-31,Bundi,Plant,Rajasthan,Bundi,6850.0,1. Nov-26.pdf,19,annexure_exact
+2026-10-31,Indore,Mandi,Madhya Pradesh,Indore,7200.0,1. Nov-26.pdf,19,annexure_exact
+2026-10-31,Indore,Plant,Madhya Pradesh,Indore,7200.0,1. Nov-26.pdf,19,annexure_exact
+2026-10-31,Kota,Mandi,Rajasthan,Kota,7250.0,1. Nov-26.pdf,19,annexure_exact
+2026-10-31,Kota,Plant,Rajasthan,Kota,7400.0,1. Nov-26.pdf,19,annexure_exact
+2026-10-31,Latur,Mandi,Maharashtra,Latur,7200.0,1. Nov-26.pdf,19,annexure_exact
+2026-10-31,Nagpur,Mandi,Maharashtra,Nagpur,7100.0,1. Nov-26.pdf,19,annexure_exact
+2026-10-31,Nagpur,Plant,Maharashtra,Nagpur,7300.0,1. Nov-26.pdf,19,annexure_exact
